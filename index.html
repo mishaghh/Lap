@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fluentigo — онлайн-школа іноземних мов</title>
+  <meta name="description" content="Німецька, англійська, французька. Індивідуально, групи A1–B2 (Standard/Intensive), розмовний клуб. Обери вчителя та запишись на пробний урок." />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sticky">
+    <a class="btn btn-primary btn-full" href="#trial">Записатися на пробний урок</a>
+  </div>
+
+  <header class="topbar" id="top">
+    <div class="container row">
+      <a class="brand" href="#top"><span class="dot"></span>Fluentigo</a>
+
+      <nav class="nav">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">☰</button>
+        <div class="menu" id="menu">
+          <a href="#formats">Формати</a>
+          <a href="#builder">Підібрати</a>
+          <a href="#packages">Пакети</a>
+          <a href="#teachers">Викладачі</a>
+          <a href="#faq">FAQ</a>
+          <a class="pill" href="#trial">Пробний урок</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="chip">Deutsch • English • Français</div>
+          <h1>Легкий сайт, який <span class="hl">продає пакет</span>, а не “один урок”.</h1>
+          <p class="lead">Індивідуально (ти сам обираєш викладача), групи A1–B2 (Standard/Intensive) та розмовний клуб.</p>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="#trial">Записатися на пробний</a>
+            <a class="btn btn-ghost" href="#builder">Підібрати формат</a>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi"><b>Обираєш викладача</b><span>твоя фішка №1</span></div>
+            <div class="kpi"><b>Пакети = результат</b><span>план + регулярність</span></div>
+            <div class="kpi"><b>Мобільно</b><span>CTA завжди під рукою</span></div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3>Як це працює</h3>
+          <ol class="steps">
+            <li><b>Пробний</b><span>рівень + ціль</span></li>
+            <li><b>Пакет</b><span>Starter / Standard / Intensive</span></li>
+            <li><b>Результат</b><span>план на 4–8 тижнів</span></li>
+          </ol>
+          <div class="note">Можеш обрати все сам — або ми підберемо за 2 хв.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="formats">
+      <div class="container">
+        <h2>Формати</h2>
+        <p class="muted">3 продукти — щоб не перевантажувати головну.</p>
+
+        <div class="grid3">
+          <article class="box box-accent">
+            <div class="top"><span class="tag">Індивідуально</span><span class="mini">Обери викладача</span></div>
+            <h3>1-на-1</h3>
+            <p>Під роботу/переїзд/екзамен. Максимум персоналізації.</p>
+            <ul>
+              <li>пакети 4/8/12+</li>
+              <li>фідбек + домашка</li>
+            </ul>
+            <a class="link" href="#teachers">Дивитись викладачів →</a>
+          </article>
+
+          <article class="box">
+            <div class="top"><span class="tag">Групи</span><span class="mini">A1–B2</span></div>
+            <h3>Standard / Intensive</h3>
+            <p>Один рівень — різний темп. Чітка програма.</p>
+            <ul>
+              <li>2–4 людини</li>
+              <li>багато speaking</li>
+            </ul>
+            <a class="link" href="#groups">Різниця темпу →</a>
+          </article>
+
+          <article class="box">
+            <div class="top"><span class="tag">Клуб</span><span class="mini">Speaking</span></div>
+            <h3>Розмовний</h3>
+            <p>Практика говоріння + теми + ролі. Ідеально як доповнення.</p>
+            <ul>
+              <li>1–2 рази/тиждень</li>
+              <li>під рівень</li>
+            </ul>
+            <a class="link" href="#club">Як проходить →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="builder">
+      <div class="container">
+        <h2>Підібрати формат самостійно</h2>
+        <p class="muted">Мова → ціль → формат → темп → рекомендація пакету.</p>
+
+        <div class="builder">
+          <form class="box" id="builderForm">
+            <label>Мова
+              <select name="language" required>
+                <option value="" disabled selected>Обери…</option>
+                <option value="de">Німецька</option>
+                <option value="en">Англійська</option>
+                <option value="fr">Французька</option>
+              </select>
+            </label>
+
+            <label>Ціль
+              <select name="goal" required>
+                <option value="" disabled selected>Обери…</option>
+                <option value="job">Робота / співбесіда</option>
+                <option value="move">Переїзд / інтеграція</option>
+                <option value="exam">Екзамен</option>
+                <option value="life">Для життя / travel</option>
+              </select>
+            </label>
+
+            <label>Формат
+              <select name="format" required>
+                <option value="" disabled selected>Обери…</option>
+                <option value="ind">Індивідуально</option>
+                <option value="group">Група</option>
+                <option value="club">Клуб</option>
+              </select>
+            </label>
+
+            <label>Темп
+              <select name="pace" required>
+                <option value="" disabled selected>Обери…</option>
+                <option value="std">Standard</option>
+                <option value="int">Intensive</option>
+              </select>
+            </label>
+
+            <label>Коментар (опц.)
+              <input name="note" placeholder="Напр.: A2, хочу більше speaking" />
+            </label>
+
+            <button class="btn btn-primary btn-full" type="submit">Показати рекомендацію</button>
+            <div class="muted small">Пізніше сюди легко підключити оплату/CRM.</div>
+          </form>
+
+          <div class="card" id="builderResult">
+            <h3>Рекомендація</h3>
+            <p class="muted">Заповни форму — тут з’явиться рекомендований пакет.</p>
+            <a class="btn btn-ghost btn-full" href="#trial">Перейти до запису</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="container">
+        <h2>Пакети (популярні)</h2>
+        <p class="muted">На головній тільки топ-3. Решта — в деталях.</p>
+
+        <div class="grid3">
+          <article class="box">
+            <h3>Starter</h3>
+            <div class="price">€XX</div>
+            <p class="muted">4 уроки • старт та план.</p>
+            <ul><li>1–2 тижні</li><li>домашка + фідбек</li></ul>
+            <a class="btn btn-primary btn-full" href="#trial">Пробний</a>
+          </article>
+
+          <article class="box box-accent">
+            <div class="badge">Найпопулярніше</div>
+            <h3>Standard</h3>
+            <div class="price">€XX</div>
+            <p class="muted">8 уроків • стабільний прогрес.</p>
+            <ul><li>4–6 тижнів</li><li>контроль прогресу</li></ul>
+            <a class="btn btn-primary btn-full" href="#trial">Записатися</a>
+          </article>
+
+          <article class="box">
+            <h3>Intensive</h3>
+            <div class="price">€XX</div>
+            <p class="muted">12 уроків • під дедлайн.</p>
+            <ul><li>3–5 тижнів</li><li>більше домашки</li></ul>
+            <a class="btn btn-primary btn-full" href="#trial">Хочу інтенсив</a>
+          </article>
+        </div>
+
+        <details class="details">
+          <summary>Показати деталі (перенос/скасування/вміст)</summary>
+          <div class="muted">
+            <p><b>Логіка:</b> продаємо пакети (4/8/12/16). Окремий урок — лише виняток.</p>
+            <ul>
+              <li>Перенос — за правилами (вкажеш точні години).</li>
+              <li>Матеріали — PDF/конспект + домашка.</li>
+              <li>Групи — стартують по набору.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section alt" id="groups">
+      <div class="container">
+        <h2>Групи: Standard vs Intensive</h2>
+        <div class="table">
+          <div class="tr head"><div></div><div><b>Standard</b></div><div><b>Intensive</b></div></div>
+          <div class="tr"><div class="th">Частота</div><div>2 рази/тиждень</div><div>3–4 рази/тиждень</div></div>
+          <div class="tr"><div class="th">Домашка</div><div>10–15 хв/день</div><div>20–30 хв/день</div></div>
+          <div class="tr"><div class="th">Кому</div><div>стабільно без перегрузу</div><div>під дедлайн/екзамен</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="club">
+      <div class="container">
+        <h2>Розмовний клуб</h2>
+        <div class="grid2">
+          <div class="card">
+            <h3>Як проходить</h3>
+            <ul><li>тема + слова</li><li>рольові сценарії</li><li>фідбек</li></ul>
+          </div>
+          <div class="card">
+            <h3>Кому підійде</h3>
+            <ul><li>“розумію, але мовчу”</li><li>як доповнення</li><li>підтримка рівня</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="teachers">
+      <div class="container">
+        <h2>Викладачі (макет)</h2>
+        <p class="muted">Тут підставиш реальних. Кнопка “Обрати” підтягує в форму ім’я.</p>
+
+        <div class="grid3">
+          <article class="box">
+            <div class="ava">A</div>
+            <h3>Анна</h3>
+            <p class="muted">Deutsch • інтеграція • telc/Goethe</p>
+            <button class="btn btn-ghost btn-full pick" type="button" data-teacher="Анна">Обрати</button>
+          </article>
+
+          <article class="box">
+            <div class="ava">M</div>
+            <h3>Макс</h3>
+            <p class="muted">English • speaking • робота</p>
+            <button class="btn btn-ghost btn-full pick" type="button" data-teacher="Макс">Обрати</button>
+          </article>
+
+          <article class="box">
+            <div class="ava">S</div>
+            <h3>Софі</h3>
+            <p class="muted">Français • фонетика • з нуля</p>
+            <button class="btn btn-ghost btn-full pick" type="button" data-teacher="Софі">Обрати</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq">
+      <div class="container">
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details><summary>Чому пакети, а не “1 урок”?</summary><p>Бо результат дає регулярність. Пакет = план + темп + контроль прогресу.</p></details>
+          <details><summary>Як обрати викладача?</summary><p>Ти обираєш сам. Після пробного можемо порадити 1–2 варіанти.</p></details>
+          <details><summary>Standard vs Intensive — що краще?</summary><p>Standard — стабільно. Intensive — під дедлайн/екзамен.</p></details>
+          <details><summary>Що входить у пакет?</summary><p>Уроки + матеріали + домашка + фідбек (уточниш склад).</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trial">
+      <div class="container">
+        <div class="trial">
+          <div>
+            <h2>Запис на пробний урок</h2>
+            <p class="muted">Форма без бекенду: після “Надіслати” відкриє Telegram або Email.</p>
+            <div class="card small-note">
+              В <b>script.js</b> зміни <code>telegramUsername</code> та <code>email</code>.
+            </div>
+          </div>
+
+          <form class="box" id="trialForm">
+            <label>Ім’я
+              <input name="name" required placeholder="Михайло" />
+            </label>
+
+            <label>Месенджер
+              <select name="messenger" required>
+                <option value="" disabled selected>Обери…</option>
+                <option>Telegram</option>
+                <option>WhatsApp</option>
+                <option>Viber</option>
+                <option>Email</option>
+              </select>
+            </label>
+
+            <label>Контакт
+              <input name="contact" required placeholder="@username або +49..." />
+            </label>
+
+            <label>Що цікавить
+              <select name="interest" required>
+                <option value="" disabled selected>Обери…</option>
+                <option>Індивідуально</option>
+                <option>Група</option>
+                <option>Клуб</option>
+                <option>Не знаю — порадьте</option>
+              </select>
+            </label>
+
+            <label>Викладач (опц.)
+              <input name="teacher" id="teacherInput" placeholder="(підставиться після 'Обрати')" />
+            </label>
+
+            <label>Коментар (опц.)
+              <input name="comment" placeholder="Мова, рівень, ціль, дедлайн…" />
+            </label>
+
+            <button class="btn btn-primary btn-full" type="submit">Надіслати заявку</button>
+
+            <div class="links">
+              <a class="link" id="tgLink" href="#">Написати в Telegram →</a>
+              <a class="link" id="mailLink" href="#">Написати на Email →</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container row foot">
+      <div class="muted">© <span id="year"></span> Fluentigo</div>
+      <div class="muted">Лендінг без бекенду • GitHub Pages-ready</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
